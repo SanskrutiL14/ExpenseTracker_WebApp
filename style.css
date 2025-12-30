@@ -1,0 +1,11 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+input, button {
+  margin: 5px;
+}
+table {
+  margin-top: 20px;
+  width: 100%;
+}
